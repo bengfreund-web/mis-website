@@ -283,7 +283,8 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 .back-to-top:hover span{transform:translateY(-3px);}
 
 /* ---------- ABOUT / BOARD ---------- */
-.board-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:56px 50px; margin-top:56px; align-items:start;}
+.board-grid{display:flex; flex-wrap:wrap; justify-content:center; gap:56px 50px; margin-top:56px; align-items:flex-start;}
+.board-grid > .board-card{flex:0 0 calc((100% - 100px) / 3);}
 .board-grid.row2{grid-template-columns:repeat(2, calc((100% - 100px) / 3)); justify-content:center;}
 .board-photo{position:relative; aspect-ratio:4/5; border-radius:var(--radius); overflow:hidden; background:var(--paper); display:flex; align-items:center; justify-content:center; margin-bottom:22px;}
 .board-photo svg.tri{position:absolute; inset:0; width:100%; height:100%;}
@@ -353,7 +354,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
   .form-grid, .form-row{grid-template-columns:1fr;}
   .footer-top{grid-template-columns:1fr; gap:32px;}
   .footer-bottom{flex-direction:column; align-items:flex-start;}
-  .board-grid, .board-grid.row2{grid-template-columns:1fr; max-width:none;}
+  .board-grid > .board-card{flex-basis:100%;}
   .contact-split{grid-template-columns:1fr;}
   .contact-photo{min-height:340px;}
   .contact-photo-inner, .contact-form-side{padding:40px 24px;}
